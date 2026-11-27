@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">PDF Editor</string>
+    <string name="app_tagline">Offline Precision PDF Workspace</string>
+
+    <!-- Navigation & Screen Titles -->
+    <string name="nav_home">Home</string>
+    <string name="nav_recent">Recent</string>
+    <string name="nav_files">All Files</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="screen_editor">PDF Editor</string>
+    <string name="screen_viewer">PDF Viewer</string>
+    <string name="screen_signature">Signature Studio</string>
+    <string name="screen_pages">Page Manager</string>
+    <string name="screen_merge">Merge PDF</string>
+    <string name="screen_split">Split &amp; Extract</string>
+    <string name="screen_compress">Compress PDF</string>
+    <string name="screen_ocr">Offline OCR</string>
+    <string name="screen_export">Print &amp; Export</string>
+    <string name="screen_about">About PDF Editor</string>
+
+    <!-- Common Actions -->
+    <string name="action_open_pdf">Open PDF</string>
+    <string name="action_create_sample">Create Sample PDF</string>
+    <string name="action_save">Save</string>
+    <string name="action_save_as">Save As</string>
+    <string name="action_export">Export</string>
+    <string name="action_share">Share</string>
+    <string name="action_print">Print</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+
+    <!-- Tools -->
+    <string name="tool_select">Select</string>
+    <string name="tool_edit_text">Edit Text</string>
+    <string name="tool_add_text">Add Text</string>
+    <string name="tool_signature">Signature</string>
+    <string name="tool_highlight">Highlight</string>
+    <string name="tool_underline">Underline</string>
+    <string name="tool_strikethrough">Strike</string>
+    <string name="tool_draw">Draw</string>
+    <string name="tool_shapes">Shapes</string>
+    <string name="tool_note">Note</string>
+    <string name="tool_image">Image</string>
+
+    <!-- Quick Actions -->
+    <string name="qa_edit_pdf">Edit PDF</string>
+    <string name="qa_merge_pdf">Merge PDF</string>
+    <string name="qa_split_pdf">Split PDF</string>
+    <string name="qa_compress_pdf">Compress</string>
+    <string name="qa_sign_pdf">Sign PDF</string>
+    <string name="qa_image_to_pdf">Image to PDF</string>
+    <string name="qa_ocr_scan">Offline OCR</string>
+    <string name="qa_pages">Pages</string>
+
+    <!-- Warnings & Messages -->
+    <string name="warning_font_glyphs_missing">Original embedded font lacks glyphs for some entered characters. Choose a matching Unicode font or revert to supported characters.</string>
+    <string name="warning_overwrite_title">Confirm Overwrite</string>
+    <string name="warning_overwrite_message">Overwrite the original PDF file? We recommend Save As to keep an untouched backup copy.</string>
+    <string name="status_offline_ready">100% Offline • Free &amp; Private</string>
+</resources>
