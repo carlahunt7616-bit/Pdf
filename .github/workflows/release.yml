@@ -32,11 +32,18 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Set up Android SDK & Accept Licenses
-        uses: android-actions/setup-android@v3
-
-      - name: Accept Android SDK Licenses
-        run: yes | sdkmanager --licenses > /dev/null 2>&1 || true
+      - name: Configure Pre-installed Android SDK & Licenses
+        run: |
+          echo "ANDROID_HOME=${ANDROID_HOME}"
+          SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -name sdkmanager | sort -V | tail -n 1)
+          if [ -n "$SDKMANAGER" ]; then
+            echo "Using sdkmanager: $SDKMANAGER"
+            yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+            "$SDKMANAGER" "platform-tools" "platforms;android-36" "platforms;android-36.1" "build-tools;36.0.0" || true
+            yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          else
+            echo "sdkmanager not found; relying on AGP auto-download with pre-installed SDK."
+          fi
 
       - name: Set up Gradle 9.3.1
         uses: gradle/actions/setup-gradle@v4
@@ -58,6 +65,7 @@ jobs:
 
       - name: Run Offline PDF Engine Unit Tests
         run: |
+          gradle :app:mergeDebugAssets --no-daemon
           gradle :app:testDebugUnitTest \
             --tests "com.example.PdfCoreEngineUnitTest" \
             --tests "com.example.ExampleUnitTest" \
